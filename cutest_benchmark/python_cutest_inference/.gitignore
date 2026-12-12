@@ -1,0 +1,7 @@
+results/
+results_*/
+exact_solution_cutest/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store

@@ -1,0 +1,7 @@
+# Keep current experiment outputs locally; regenerate them from the entry point.
+/results/
+/figures/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
